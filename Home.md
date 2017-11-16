@@ -17,5 +17,10 @@
 * Split the codebase into server and client parts (clones at this point)
 * Looked at Java RMI and tried to incorporate it in the code
 
-### November 2nd
-* TBD
+### November 15
+* Split into two teams: initialization and input handling.
+* Input was sent correctly over the network. The major problem was that we accidentally created two input handlers on the server.
+* We discussed alternatives for sending initialization.
+
+### November 16
+* Input team added a fix for when the client loses focus while holding a key.
